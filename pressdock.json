@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "42c5c168-df4c-4ca7-8937-052bba24801d",
+  "name": "Studio North",
+  "slug": "studio-north",
+  "domain": "http://localhost:8011",
+  "phpVersion": "8.4",
+  "wordpressVersion": "7.1.2",
+  "database": {
+    "name": "pressdock_studio_north_6dfc5d46",
+    "user": "pressdock_studio_north_6dfc5d46",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "credentialId": "site-42c5c168-df4c-4ca7-8937-052bba24801d",
+    "tablePrefix": "wp_"
+  },
+  "port": 8011,
+  "createdAt": "2026-09-28T00:00:57.351Z",
+  "runtime": {
+    "status": "running",
+    "pid": 9024
+  },
+  "folderPath": "C:\\Users\\wasif\\OneDrive\\Desktop\\wp sites\\studio-north",
+  "gitConnected": true
+}
